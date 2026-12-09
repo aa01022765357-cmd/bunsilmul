@@ -1,0 +1,6 @@
+{
+  "name": "분실물 보관 · 기한 관리 대시보드",
+  "description": "Firebase Firestore 기반 분실물 등록·반환 관리 및 보관 기한 판정기 단일 HTML 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
